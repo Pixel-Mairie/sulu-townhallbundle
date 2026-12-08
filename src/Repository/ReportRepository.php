@@ -95,6 +95,13 @@ class ReportRepository extends EntityRepository implements DataProviderRepositor
         return $queryBuilder;
     }
 
+    /**
+     * @param string $alias
+     * @param string $locale
+     * @param array<string, mixed> $options
+     *
+     * @return array<string, mixed>
+     */
     protected function append(QueryBuilder $queryBuilder, $alias, $locale, $options = []): array
     {
         $queryBuilder->andWhere($alias . '.isActive = :isActive');

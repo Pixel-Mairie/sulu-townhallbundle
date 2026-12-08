@@ -25,7 +25,10 @@ class ProcedureReferenceProvider
             $locale,
             mb_substr($procedure->getTitle() ?? '', 0, 191),
             $context,
-            ['id' => $procedure->getId(), 'locale' => $locale],
+            [
+                'id' => $procedure->getId(),
+                'locale' => $locale,
+            ],
         );
 
         if ($cover = $procedure->getCover()) {

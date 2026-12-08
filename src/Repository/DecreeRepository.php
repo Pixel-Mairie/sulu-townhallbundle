@@ -84,6 +84,13 @@ class DecreeRepository extends EntityRepository implements DataProviderRepositor
         ];
     }
 
+    /**
+     * @param string $alias
+     * @param string $locale
+     * @param array<string, mixed> $options
+     *
+     * @return array<string, mixed>
+     */
     protected function append(QueryBuilder $queryBuilder, $alias, $locale, $options = []): array
     {
         $queryBuilder
