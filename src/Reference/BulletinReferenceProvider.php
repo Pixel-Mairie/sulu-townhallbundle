@@ -25,7 +25,9 @@ class BulletinReferenceProvider
             $locale,
             mb_substr((string) $bulletin->getTitle(), 0, 191),
             $context,
-            ['id' => $bulletin->getId()],
+            [
+                'id' => (string) $bulletin->getId(),
+            ],
         );
 
         if ($cover = $bulletin->getCover()) {

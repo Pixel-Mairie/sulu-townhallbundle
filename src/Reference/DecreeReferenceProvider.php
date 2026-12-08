@@ -25,7 +25,9 @@ class DecreeReferenceProvider
             $locale,
             mb_substr((string) $decree->getTitle(), 0, 191),
             $context,
-            ['id' => $decree->getId()],
+            [
+                'id' => (string) $decree->getId(),
+            ],
         );
 
         if ($pdf = $decree->getPdf()) {

@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.3.0 (08/12/2026)
+
++ Update display of municipal bulletins list: grouped by year, with a year filter and pagination
+- Fix reference router attributes type
+- Fix missing types on repositories for static analysis
+
 ## 3.2.0 (24/11/2026)
 
 + Update display of decrees list

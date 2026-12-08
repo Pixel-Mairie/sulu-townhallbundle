@@ -21,3 +21,11 @@ townhall.report.empty: Aucun compte-rendu ne correspond à votre recherche.
 townhall.report.pagination: Pagination des comptes-rendus
 townhall.report.pagination.previous: Page précédente
 townhall.report.pagination.next: Page suivante
+townhall.bulletin.filter.year: Année
+townhall.bulletin.filter.allYears: Toutes les années
+townhall.bulletin.filter.submit: Filtrer
+townhall.bulletin.download: Télécharger
+townhall.bulletin.empty: Aucun bulletin ne correspond à votre recherche.
+townhall.bulletin.pagination: Pagination des bulletins
+townhall.bulletin.pagination.previous: Page précédente
+townhall.bulletin.pagination.next: Page suivante

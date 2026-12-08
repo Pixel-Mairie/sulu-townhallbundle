@@ -25,7 +25,9 @@ class ReportReferenceProvider
             $locale,
             mb_substr($report->getTitle() ?? '', 0, 191),
             $context,
-            ['id' => $report->getId()],
+            [
+                'id' => (string) $report->getId(),
+            ],
         );
 
         if ($document = $report->getDocument()) {
